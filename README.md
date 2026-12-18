@@ -26,6 +26,7 @@ Have a look around, and feel free to reach out if something catches your eye.
 | 🧶 | [**strikke-app**](https://github.com/SimonFrom/strikke-app) | A knitting companion app · *TypeScript, React Native, Expo* |
 | 🚲 | [**cykel-service-v0**](https://github.com/SimonFrom/cykel-service-v0) | Keeps track of customers, bikes and repairs for small bike workshops · *Expo, Supabase* |
 | ⌨️ | [**nvim-config**](https://github.com/SimonFrom/nvim-config) | My personal Neovim setup · *Lua* |
+| :notebook_with_decorative_cover: | [**notat**](https://github.com/SimonFrom/notat) | My experiment with spec driven dev work making a TUI note app · *Go/Claude* |
 
 ## 🛠️ What I work with
 
